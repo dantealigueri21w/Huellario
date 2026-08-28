@@ -99,7 +99,7 @@ private val revelacionPorGrupo = mapOf(
  * acertar tiene que sentirse distinto de fallar (sección 2.1 del handoff de esta app).
  */
 @Composable
-fun IlustracionRevelacion(grupo: GrupoBiologico, modifier: Modifier = Modifier) {
+fun IlustracionRevelacion(grupo: GrupoBiologico, modifier: Modifier = Modifier.size(180.dp)) {
     val recurso = revelacionPorGrupo[grupo] ?: R.drawable.revelacion_ave
-    Image(painter = painterResource(recurso), contentDescription = null, modifier = modifier.size(180.dp))
+    Image(painter = painterResource(recurso), contentDescription = null, modifier = modifier)
 }

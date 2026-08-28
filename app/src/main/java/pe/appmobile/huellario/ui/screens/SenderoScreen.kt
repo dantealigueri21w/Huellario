@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -195,7 +196,7 @@ private fun PanelAcierto(especie: Especie, onContinuar: () -> Unit) {
     ) {
         IlustracionRevelacion(
             grupo = especie.grupo,
-            modifier = Modifier.scale(escala.value).semantics { contentDescription = descripcionIlustracion },
+            modifier = Modifier.size(180.dp).scale(escala.value).semantics { contentDescription = descripcionIlustracion },
         )
         Text(
             text = stringResource(R.string.revelacion_titulo, especie.nombreComun),
