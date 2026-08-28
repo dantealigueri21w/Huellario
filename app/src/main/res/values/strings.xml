@@ -19,7 +19,10 @@
     <string name="home_cd_perfil">Ver perfil</string>
     <string name="home_cd_huellario">Abrir el Huellario</string>
     <string name="home_progreso">%1$d de %2$d especies</string>
-    <string name="home_cd_wayra">Wayra, tu guía. %1$d especies registradas en total</string>
+    <string name="home_cd_wayra">Wayra, tu guía</string>
+    <string name="home_ayuda_wayra">Toca un sendero del mapa para explorarlo. Todos están abiertos: empieza por el que quieras.</string>
+    <string name="home_total_especies">%1$d de 40 especies en tu Huellario</string>
+    <string name="home_sendero_completado_cd">, sendero completo</string>
 
     <!-- Sendero -->
     <string name="sendero_pregunta_tamano">¿Qué tamaño tiene?</string>
