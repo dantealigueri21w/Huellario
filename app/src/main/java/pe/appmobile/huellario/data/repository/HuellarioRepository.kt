@@ -34,6 +34,8 @@ data class SenderoConProgreso(
 
 data class OpcionesDeRasgos(val colores: List<String>, val dondes: List<String>, val conductas: List<String>)
 
+data class EntradaHuellario(val especie: Especie, val nombreSendero: String, val fecha: Long)
+
 class HuellarioRepository(private val db: AppDatabase) {
 
     suspend fun sembrarSiEsPrimerLanzamiento() {
@@ -141,6 +143,17 @@ class HuellarioRepository(private val db: AppDatabase) {
 
     suspend fun obtenerIdsEspeciesRegistradasDeSendero(senderoId: String): Set<String> =
         db.registroHuellarioDao().obtenerTodos().filter { it.senderoId == senderoId }.map { it.especieId }.toSet()
+
+    /** El Huellario completo -- una ficha real por cada especie confirmada, la más reciente primero. */
+    suspend fun obtenerHuellarioCompleto(): List<EntradaHuellario> {
+        val registros = db.registroHuellarioDao().obtenerTodos().sortedByDescending { it.fecha }
+        val senderosPorId = db.senderoDao().obtenerTodos().associateBy { it.id }
+        return registros.mapNotNull { registro ->
+            val especie = db.especieDao().obtenerPorId(registro.especieId)?.toDomain() ?: return@mapNotNull null
+            val nombreSendero = senderosPorId[registro.senderoId]?.nombre ?: registro.senderoId
+            EntradaHuellario(especie = especie, nombreSendero = nombreSendero, fecha = registro.fecha)
+        }
+    }
 
     suspend fun obtenerOpcionesDeRasgos(senderoId: String): OpcionesDeRasgos {
         val especies = obtenerEspeciesDeSendero(senderoId)
