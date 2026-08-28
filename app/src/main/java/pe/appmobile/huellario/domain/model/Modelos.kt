@@ -6,6 +6,8 @@ enum class Epoca { SECA, LLUVIOSA }
 
 enum class GrupoBiologico { AVE, MAMIFERO, ANFIBIO_REPTIL, PLANTA, INSECTO_POLINIZADOR }
 
+enum class Rasgo { TAMANO, COLOR, DONDE, CONDUCTA }
+
 data class Especie(
     val id: String,
     val nombreComun: String,

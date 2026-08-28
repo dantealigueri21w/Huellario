@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Huellario</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_1_titulo">Bienvenido a Huellario</string>
+    <string name="onboarding_1_texto">Wayra encontró un rastro. Ayúdalo a descubrir qué especie lo dejó.</string>
+    <string name="onboarding_2_titulo">Describe antes de identificar</string>
+    <string name="onboarding_2_texto">Fíjate en el tamaño, el color, dónde está y qué está haciendo. Eso es lo que reduce las posibilidades, no adivinar un nombre.</string>
+    <string name="onboarding_3_titulo">Confirma lo que viste</string>
+    <string name="onboarding_3_texto">Cuando queden pocas especies posibles, elige la que de verdad coincide con lo que observaste.</string>
+    <string name="onboarding_4_titulo">Sin internet, sin cuentas</string>
+    <string name="onboarding_4_texto">Todo lo que registres se guarda en este dispositivo. Nunca se pide tu nombre real.</string>
+    <string name="onboarding_continuar">Continuar</string>
+    <string name="onboarding_empezar">Empezar</string>
+
+    <!-- Home -->
+    <string name="home_titulo">El Mapa de Senderos</string>
+    <string name="home_cd_perfil">Ver perfil</string>
+    <string name="home_cd_huellario">Abrir el Huellario</string>
+    <string name="home_progreso">%1$d de %2$d especies</string>
+    <string name="home_cd_wayra">Wayra, tu guía. %1$d especies registradas en total</string>
+
+    <!-- Sendero -->
+    <string name="sendero_pregunta_tamano">¿Qué tamaño tiene?</string>
+    <string name="sendero_pregunta_color">¿De qué color es?</string>
+    <string name="sendero_pregunta_donde">¿Dónde está?</string>
+    <string name="sendero_pregunta_conducta">¿Qué está haciendo?</string>
+    <string name="sendero_tamano_pequeno">Chico</string>
+    <string name="sendero_tamano_mediano">Mediano</string>
+    <string name="sendero_tamano_grande">Grande</string>
+    <string name="sendero_candidatos_titulo">¿Cuál de estas especies viste?</string>
+    <string name="sendero_cd_candidato">Elegir %1$s como la especie observada</string>
+    <string name="sendero_resultado_acierto">¡Registrado en tu Huellario!</string>
+    <string name="sendero_resultado_fallo_titulo">Esa no es</string>
+    <string name="sendero_sendero_completo">Terminaste este sendero. Vuelve a visitarlo cuando quieras.</string>
+    <string name="sendero_cd_rastro">Rastro encontrado, obsérvalo con cuidado</string>
+    <string name="sendero_cd_ayuda">Pedir una pista a Wayra</string>
+    <string name="sendero_continuar">Seguir explorando</string>
+    <string name="sendero_reintentar">Volver a describir</string>
+
+    <!-- Ayuda (seccion 5.8 del maestro: ayuda a pedido, nunca la respuesta) -->
+    <string name="sendero_ayuda_generica">Toca el tamaño, el color, dónde está y qué hace el animal o la planta del rastro. Cuantas más coincidan con lo que de verdad viste, más corta será la lista.</string>
+    <string name="sendero_ayuda_con_pista">Fíjate otra vez en el tamaño: la mayoría de las especies que quedan no son de ese tamaño.</string>
+
+    <!-- Explicación de por qué un candidato no coincide, no genérica (seccion 2.1 del handoff) -->
+    <string name="sendero_fallo_rasgo_tamano">Wayra menea la cabeza: el tamaño que describiste no coincide con lo que dejó este rastro.</string>
+    <string name="sendero_fallo_rasgo_color">Wayra menea la cabeza: el color que describiste no coincide con lo que dejó este rastro.</string>
+    <string name="sendero_fallo_rasgo_donde">Wayra menea la cabeza: el lugar que describiste no coincide con lo que dejó este rastro.</string>
+    <string name="sendero_fallo_rasgo_conducta">Wayra menea la cabeza: lo que describiste haciendo no coincide con lo que dejó este rastro.</string>
+    <string name="sendero_fallo_generico">Wayra menea la cabeza: esa no es. Fíjate de nuevo en lo que describiste.</string>
+
+    <!-- Revelacion al acertar (especifica de la especie, no la huella generica otra vez) -->
+    <string name="revelacion_titulo">¡Era %1$s!</string>
+    <string name="revelacion_nombre_cientifico">%1$s</string>
+    <string name="revelacion_dato">Vive %1$s y %2$s.</string>
+    <string name="revelacion_cd_ilustracion">Silueta real de %1$s</string>
+
+    <!-- El Huellario (coleccion) -->
+    <string name="huellario_titulo">Tu Huellario</string>
+    <string name="huellario_vacio">Todavía no registraste ninguna especie. Sal a un sendero y encuentra tu primer rastro.</string>
+    <string name="huellario_especie_mas_vista">Especie que más registraste: %1$s</string>
+    <string name="huellario_sendero_mas_visitado">Sendero más visitado: %1$s</string>
+    <string name="huellario_total">%1$d especies distintas de 40</string>
+    <string name="huellario_cd_volver">Volver al mapa</string>
+    <string name="huellario_cd_ficha">%1$s, registrado el %2$s en %3$s</string>
+
+    <!-- Parental gate -->
+    <string name="gate_instruccion">Mantén presionado 3 segundos</string>
+    <string name="gate_titulo">Zona para quien acompaña</string>
+    <string name="gate_progreso_titulo">Progreso del niño</string>
+    <string name="gate_ajustes_sonido">Sonido</string>
+    <string name="gate_ajustes_vibracion">Vibración</string>
+    <string name="gate_version">Versión %1$s</string>
+    <string name="gate_cd_volver">Salir de la zona para quien acompaña</string>
+
+    <!-- Ajustes (accesibles también para el niño) -->
+    <string name="ajustes_titulo">Ajustes</string>
+    <string name="ajustes_sonido">Sonido</string>
+    <string name="ajustes_vibracion">Vibración</string>
+</resources>
