@@ -83,3 +83,35 @@
     `fabrica34`, ningún AVD nuevo creado.
 - Hash local de verificación (no es el entregable — ver sección 15 del maestro): el entregable
   sale del artifact de GitHub Actions, se registra en esta bitácora cuando exista.
+
+## Parte 4: rediseño de los 8 iconos de sendero (revisión de calidad de arte)
+
+- Corrección pedida tras revisar el primer APK: el detalle de los 8 iconos de sendero no alcanzaba
+  el nivel esperado. Rehechos con iteración visual real (navegador abierto en vivo sobre
+  `iconos-preview.html`, screenshot → crítica → ajuste → screenshot, no "generar SVG y asumir"),
+  no solo con el script generador a ciegas.
+- Cada icono pasó de un dibujo plano de un solo color a: fondo circular con degradado radial
+  propio del hábitat, sujeto principal con planos/facetas de luz y sombra, textura (vetas, grietas,
+  liquen, rocío) y un detalle vivo (abeja, libélula, chuquiragua) — 8 gradientes de fondo +
+  16 gradientes propios del sujeto, ninguno inventado fuera de la paleta real de la app.
+- Bugs propios encontrados y corregidos durante la iteración visual (no en el script, en el
+  diseño): el reflejo de la totora en `humedal` se salía del `viewBox` por un `translate()` mal
+  calculado; la roca de `costa_rocosa` era una mancha redonda en vez de una roca facetada; las
+  ramas de `bosque_seco` eran simétricas ("M" geométrica) en vez de orgánicas; la pared de
+  `quebrada` era plana y su gradiente terminaba en un verde ajeno a la paleta violeta del icono.
+- Fuente única portada al script real (`documentos-fuente/_scripts-generadores/gen_huellario_vector.py`,
+  función `gen_iconos_sendero()`): mismo patrón SVG+VectorDrawable de siempre, viewport subido de
+  120 a 240, con helpers nuevos (`_c`/`_e` para círculos/elipses, `_radial_attr`/`_linear_attr`
+  para bloques `aapt:attr` de degradado, `_fondo_circular` para el fondo compartido) — los 8
+  `icono_*.xml` de `app/src/main/res/drawable/` se regeneraron desde ahí, no se tocaron a mano.
+- `IconoSendero` ahora se muestra a **220dp** en `HomeScreen.kt` (antes 120dp), por pedido
+  explícito: "más de 200dp". Como cada icono ya trae su propio fondo circular pintado, el estado
+  "sendero iniciado" — antes un relleno de color detrás del icono, que ahora quedaría tapado —
+  pasó a ser un anillo de 4dp alrededor (`Modifier.border`), visible sobre cualquier fondo. La
+  lista de 8 senderos ya no cabe en el área fija de antes con iconos tan grandes, así que el
+  `FlowRow` de Home ganó `verticalScroll` (mismo patrón usado en `SenderoScreen`).
+- `./gradlew clean lintDebug assembleDebug`: BUILD SUCCESSFUL. `./gradlew testDebugUnitTest`:
+  **80 tests, 0 fallos** (sin cambios de lógica, solo arte y layout).
+- Verificado en el emulador `fabrica34` con el APK real instalado: los 8 iconos se ven con el
+  detalle nuevo a 220dp, el anillo naranja de "iniciado" es visible, el scroll vertical funciona,
+  sin errores en `logcat`.

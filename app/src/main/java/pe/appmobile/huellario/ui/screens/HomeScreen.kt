@@ -2,6 +2,7 @@ package pe.appmobile.huellario.ui.screens
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -14,7 +15,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.CheckCircle
@@ -71,7 +75,7 @@ fun HomeScreen(
 
             if (!uiState.cargando) {
                 FlowRow(
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.weight(1f).verticalScroll(rememberScrollState()),
                     horizontalArrangement = Arrangement.spacedBy(16.dp),
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
@@ -158,22 +162,26 @@ private fun MarcadorDeSendero(senderoConProgreso: SenderoConProgreso, onClick: (
         descripcionEstado
     Column(
         modifier = Modifier
-            .size(120.dp)
+            .width(220.dp)
             .clickable(onClick = onClick)
             .semantics { contentDescription = descripcion },
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
-            Box(
+        Box {
+            // El icono ya trae su propio fondo circular (parte del arte); el estado "iniciado"
+            // se marca con un anillo alrededor, no con un relleno detrás que quedaría oculto.
+            IconoSendero(
+                senderoId = senderoConProgreso.sendero.id,
                 modifier = Modifier
-                    .fillMaxWidth()
-                    .background(
-                        color = if (iniciado) MaterialTheme.colorScheme.tertiary.copy(alpha = 0.18f) else Color.Transparent,
-                        shape = CircleShape,
+                    .size(220.dp)
+                    .then(
+                        if (iniciado) {
+                            Modifier.border(4.dp, MaterialTheme.colorScheme.tertiary, CircleShape)
+                        } else {
+                            Modifier
+                        },
                     ),
-            ) {
-                IconoSendero(senderoId = senderoConProgreso.sendero.id, modifier = Modifier.fillMaxWidth())
-            }
+            )
             if (completo) {
                 Icon(
                     imageVector = Icons.Filled.CheckCircle,
@@ -181,12 +189,13 @@ private fun MarcadorDeSendero(senderoConProgreso: SenderoConProgreso, onClick: (
                     tint = MaterialTheme.colorScheme.tertiary,
                     modifier = Modifier
                         .align(Alignment.TopEnd)
-                        .size(22.dp)
+                        .size(28.dp)
                         .shadow(2.dp, CircleShape)
                         .background(MaterialTheme.colorScheme.surface, CircleShape),
                 )
             }
         }
+        Spacer(Modifier.height(4.dp))
         Text(
             text = "${senderoConProgreso.especiesRegistradas}/${senderoConProgreso.totalEspecies}",
             style = MaterialTheme.typography.labelLarge,
