@@ -4,14 +4,18 @@ enum class Tamano { PEQUENO, MEDIANO, GRANDE }
 
 enum class Epoca { SECA, LLUVIOSA }
 
+enum class GrupoBiologico { AVE, MAMIFERO, ANFIBIO_REPTIL, PLANTA, INSECTO_POLINIZADOR }
+
 data class Especie(
     val id: String,
     val nombreComun: String,
+    val nombreCientifico: String = "",
     val senderoId: String,
     val tamano: Tamano,
     val colorDominante: String,
     val donde: String,
     val conducta: String,
+    val grupo: GrupoBiologico = GrupoBiologico.AVE,
     val epocasDisponibles: Set<Epoca> = setOf(Epoca.SECA, Epoca.LLUVIOSA),
 )
 

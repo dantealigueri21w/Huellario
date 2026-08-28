@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "database": {
     "version": 1,
-    "identityHash": "aa2d43e6d096c438f0ed705ddec1532a",
+    "identityHash": "6b91b4daaf992f269391519037495b28",
     "entities": [
       {
         "tableName": "perfil",
@@ -72,7 +72,7 @@
       },
       {
         "tableName": "especie",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `nombreComun` TEXT NOT NULL, `nombreCientifico` TEXT NOT NULL, `senderoId` TEXT NOT NULL, `tamano` TEXT NOT NULL, `colorDominante` TEXT NOT NULL, `donde` TEXT NOT NULL, `conducta` TEXT NOT NULL, `epocasDisponiblesCsv` TEXT NOT NULL, PRIMARY KEY(`id`), FOREIGN KEY(`senderoId`) REFERENCES `sendero`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `nombreComun` TEXT NOT NULL, `nombreCientifico` TEXT NOT NULL, `senderoId` TEXT NOT NULL, `tamano` TEXT NOT NULL, `colorDominante` TEXT NOT NULL, `donde` TEXT NOT NULL, `conducta` TEXT NOT NULL, `epocasDisponiblesCsv` TEXT NOT NULL, `grupo` TEXT NOT NULL, PRIMARY KEY(`id`), FOREIGN KEY(`senderoId`) REFERENCES `sendero`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
         "fields": [
           {
             "fieldPath": "id",
@@ -125,6 +125,12 @@
           {
             "fieldPath": "epocasDisponiblesCsv",
             "columnName": "epocasDisponiblesCsv",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "grupo",
+            "columnName": "grupo",
             "affinity": "TEXT",
             "notNull": true
           }
@@ -424,7 +430,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'aa2d43e6d096c438f0ed705ddec1532a')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '6b91b4daaf992f269391519037495b28')"
     ]
   }
 }

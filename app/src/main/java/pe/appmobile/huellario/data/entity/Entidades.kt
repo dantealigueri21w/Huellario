@@ -42,6 +42,7 @@ data class EspecieEntity(
     val donde: String,
     val conducta: String,
     val epocasDisponiblesCsv: String,
+    val grupo: String = "AVE",
 )
 
 @Entity(

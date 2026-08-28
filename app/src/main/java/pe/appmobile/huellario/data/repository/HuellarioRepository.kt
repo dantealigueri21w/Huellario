@@ -15,6 +15,7 @@ import pe.appmobile.huellario.domain.engine.MotorRepaso
 import pe.appmobile.huellario.domain.model.DescripcionNino
 import pe.appmobile.huellario.domain.model.Epoca
 import pe.appmobile.huellario.domain.model.Especie
+import pe.appmobile.huellario.domain.model.GrupoBiologico
 import pe.appmobile.huellario.domain.model.RegistroHuellario
 import pe.appmobile.huellario.domain.model.RepasoPendiente
 import pe.appmobile.huellario.domain.model.Tamano
@@ -154,10 +155,12 @@ class HuellarioRepository(private val db: AppDatabase) {
 private fun EspecieEntity.toDomain(): Especie = Especie(
     id = id,
     nombreComun = nombreComun,
+    nombreCientifico = nombreCientifico,
     senderoId = senderoId,
     tamano = Tamano.valueOf(tamano),
     colorDominante = colorDominante,
     donde = donde,
     conducta = conducta,
+    grupo = GrupoBiologico.valueOf(grupo),
     epocasDisponibles = epocasDisponiblesCsv.split(",").map { Epoca.valueOf(it) }.toSet(),
 )
