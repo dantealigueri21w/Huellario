@@ -28,13 +28,13 @@
     </path>
     <path android:pathData="M120,24 A96,96 0 1 1 119.9,24 Z" android:strokeColor="#2D5F4C" android:strokeWidth="2" android:fillAlpha="0.45"/>
     <group android:translateX="56" android:translateY="20" android:scaleX="0.55" android:scaleY="0.55">
-        h android:pathData="M104,150 C100,164 140,164 136,150 C132,138 108,138 104,150 Z" android:fillColor="#453729"/>
-        h android:pathData="M98,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#453729"/>
-        h android:pathData="M142,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#453729"/>
+        <path android:pathData="M104,150 C100,164 140,164 136,150 C132,138 108,138 104,150 Z" android:fillColor="#453729"/>
+        <path android:pathData="M98,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#453729"/>
+        <path android:pathData="M142,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#453729"/>
     </group>
     <group android:translateX="30" android:translateY="86" android:scaleX="0.8" android:scaleY="0.8">
-        h android:pathData="M104,150 C100,164 140,164 136,150 C132,138 108,138 104,150 Z" android:fillColor="#2D5F4C"/>
-        h android:pathData="M98,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#2D5F4C"/>
-        h android:pathData="M142,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#2D5F4C"/>
+        <path android:pathData="M104,150 C100,164 140,164 136,150 C132,138 108,138 104,150 Z" android:fillColor="#2D5F4C"/>
+        <path android:pathData="M98,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#2D5F4C"/>
+        <path android:pathData="M142,113 a9,9 0 1,0 0.1,0 Z" android:fillColor="#2D5F4C"/>
     </group>
 </vector>
