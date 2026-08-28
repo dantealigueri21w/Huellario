@@ -32,6 +32,7 @@ import androidx.compose.ui.unit.dp
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
+import java.util.Locale
 import pe.appmobile.huellario.R
 import pe.appmobile.huellario.data.repository.EntradaHuellario
 import pe.appmobile.huellario.ui.art.IlustracionRevelacion
@@ -39,7 +40,7 @@ import pe.appmobile.huellario.ui.components.PoseWayra
 import pe.appmobile.huellario.ui.components.WayraGuia
 import pe.appmobile.huellario.ui.viewmodel.HuellarioUiState
 
-private val formatoFecha = DateTimeFormatter.ofPattern("d 'de' MMMM")
+private val formatoFecha = DateTimeFormatter.ofPattern("d 'de' MMMM", Locale.Builder().setLanguage("es").setRegion("PE").build())
 
 @Composable
 fun HuellarioScreen(uiState: HuellarioUiState, onVolver: () -> Unit) {

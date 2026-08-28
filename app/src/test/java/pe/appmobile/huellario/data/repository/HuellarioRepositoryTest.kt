@@ -83,13 +83,13 @@ class HuellarioRepositoryTest {
     }
 
     @Test
-    fun `las estadisticas reflejan los registros reales guardados`() = runTest {
+    fun `las estadisticas reflejan los registros reales guardados, con nombres reales, no ids`() = runTest {
         repository.sembrarSiEsPrimerLanzamiento()
         repository.confirmarRegistro("vicuna", "puna_alta", DescripcionNino(), candidatosMostrados = 4)
         repository.confirmarRegistro("vicuna", "puna_alta", DescripcionNino(), candidatosMostrados = 4)
         val estadisticas = repository.obtenerEstadisticas()
-        assertEquals("vicuna", estadisticas.especieMasRegistrada)
-        assertEquals("puna_alta", estadisticas.senderoMasVisitado)
+        assertEquals("Vicuña", estadisticas.especieMasRegistrada)
+        assertEquals("La Puna Alta", estadisticas.senderoMasVisitado)
     }
 
     @Test

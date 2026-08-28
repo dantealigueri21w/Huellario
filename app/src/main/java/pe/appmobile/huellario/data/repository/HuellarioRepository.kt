@@ -84,9 +84,11 @@ class HuellarioRepository(private val db: AppDatabase) {
 
     suspend fun obtenerEstadisticas(): EstadisticasHuellario {
         val historial = obtenerHistorialDominio()
+        val especieId = MotorEstadisticasHuellario.especieMasRegistrada(historial)
+        val senderoId = MotorEstadisticasHuellario.senderoMasVisitado(historial)
         return EstadisticasHuellario(
-            especieMasRegistrada = MotorEstadisticasHuellario.especieMasRegistrada(historial),
-            senderoMasVisitado = MotorEstadisticasHuellario.senderoMasVisitado(historial),
+            especieMasRegistrada = especieId?.let { db.especieDao().obtenerPorId(it)?.nombreComun },
+            senderoMasVisitado = senderoId?.let { id -> db.senderoDao().obtenerTodos().firstOrNull { it.id == id }?.nombre },
             totalEspeciesDistintas = MotorEstadisticasHuellario.totalEspeciesDistintasRegistradas(historial),
         )
     }

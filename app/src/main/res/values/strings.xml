@@ -56,7 +56,7 @@
     <!-- Revelacion al acertar (especifica de la especie, no la huella generica otra vez) -->
     <string name="revelacion_titulo">¡Era %1$s!</string>
     <string name="revelacion_nombre_cientifico">%1$s</string>
-    <string name="revelacion_dato">Vive %1$s y %2$s.</string>
+    <string name="revelacion_dato">Vive en %1$s. Suele estar %2$s.</string>
     <string name="revelacion_cd_ilustracion">Silueta real de %1$s</string>
 
     <!-- El Huellario (coleccion) -->
