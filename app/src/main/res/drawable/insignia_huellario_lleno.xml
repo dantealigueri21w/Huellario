@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "insignia_huellario_lleno", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,8 A112,112 0 1 1 119.9,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="120" android:startY="8" android:endX="120" android:endY="232">
+                <item android:offset="0" android:color="#EDA97A"/>
+                <item android:offset="0.45" android:color="#E8935C"/>
+                <item android:offset="1" android:color="#B06635"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M120,24 A96,96 0 1 1 119.9,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="91" android:centerY="92" android:gradientRadius="200">
+                <item android:offset="0" android:color="#FFFFFF"/>
+                <item android:offset="0.55" android:color="#F2F7F0"/>
+                <item android:offset="1" android:color="#C7D6CC"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M120,24 A96,96 0 1 1 119.9,24 Z" android:strokeColor="#2D5F4C" android:strokeWidth="2" android:fillAlpha="0.45"/>
+    <path android:pathData="M60,84 L118,90 L118,166 L60,160 Z" android:fillColor="#F2F7F0" android:strokeColor="#1F3B32" android:strokeWidth="3"/>
+    <path android:pathData="M180,84 L122,90 L122,166 L180,160 Z" android:fillColor="#F2F7F0" android:strokeColor="#1F3B32" android:strokeWidth="3"/>
+    <path android:pathData="M86,117 a9,9 0 1,0 0.1,0 Z" android:fillColor="#453729" android:fillAlpha="0.8"/>
+    <path android:pathData="M154,117 a9,9 0 1,0 0.1,0 Z" android:fillColor="#453729" android:fillAlpha="0.8"/>
+</vector>

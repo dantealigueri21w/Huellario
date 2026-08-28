@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_valle_verde", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M56,104 L56,72 L64,72 L64,104 Z" android:fillColor="#453729"/>
+    <path android:pathData="M60,30 C36,30 30,54 44,66 C36,78 50,90 60,80 C70,90 84,78 76,66 C90,54 84,30 60,30 Z" android:fillColor="#2D5F4C"/>
+    <path android:pathData="M48,52 Q60,44 72,52" android:strokeColor="#1F3B32" android:strokeWidth="2" android:fillAlpha="0.3"/>
+
+</vector>

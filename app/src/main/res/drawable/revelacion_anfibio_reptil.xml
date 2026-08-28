@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "revelacion_anfibio_reptil", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:pathData="M102,150 a56,8 0 1,0 0.1,0 Z" android:fillColor="#1F3B32" android:fillAlpha="0.2"/>
+    <path android:pathData="M56,132 L34,148 M148,130 L172,144 M76,146 L66,164 M126,148 L136,166" android:strokeColor="#2D5F4C" android:strokeWidth="7" android:strokeLineCap="round" android:fillAlpha="0.85"/>
+    <path android:pathData="M56,140 Q40,110 70,96 Q100,84 132,96 Q160,108 148,138 Q120,152 100,150 Q76,152 56,140 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="85" android:centerY="105" android:gradientRadius="110">
+                <item android:offset="0" android:color="#5FA37B"/><item android:offset="1" android:color="#2D5F4C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M74,92 a12,12 0 1,0 0.1,0" android:fillColor="#F2F7F0"/>
+    <path android:pathData="M120,90 a12,12 0 1,0 0.1,0" android:fillColor="#F2F7F0"/>
+    <path android:pathData="M74,87 a5,5 0 1,0 0.1,0 Z" android:fillColor="#1F3B32"/>
+    <path android:pathData="M120,85 a5,5 0 1,0 0.1,0 Z" android:fillColor="#1F3B32"/>
+
+</vector>

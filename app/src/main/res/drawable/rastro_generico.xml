@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "huella", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:pathData="M54,55 a16,9 0 1,0 32,0 a16,9 0 1,0 -32,0" android:fillColor="#6B5842" android:fillAlpha="0.30"/>
+    <path android:pathData="M120,140 a18,10 0 1,0 36,0 a18,10 0 1,0 -36,0" android:fillColor="#6B5842" android:fillAlpha="0.30"/>
+    <path android:pathData="M54,154 a46,14 0 1,0 92,0 a46,14 0 1,0 -92,0" android:fillColor="#1F3B32" android:fillAlpha="0.20"/>
+    <path android:pathData="M68,108 C64,140 136,140 132,108 C128,80 72,80 68,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="92" android:centerY="94" android:gradientRadius="60">
+                <item android:offset="0" android:color="#6B5842"/>
+                <item android:offset="1" android:color="#453729"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M87.6,95.6 Q64.9,64.9 68.9,56.9 Q72.9,64.9 93.6,95.6 Z" android:fillColor="#453729"/>
+    <path android:pathData="M95.4,91.0 Q84.6,53.5 88.6,45.5 Q92.6,53.5 101.4,91.0 Z" android:fillColor="#453729"/>
+    <path android:pathData="M104.6,91.0 Q107.4,53.5 111.4,45.5 Q115.4,53.5 110.6,91.0 Z" android:fillColor="#453729"/>
+    <path android:pathData="M112.4,95.6 Q127.1,64.9 131.1,56.9 Q135.1,64.9 118.4,95.6 Z" android:fillColor="#453729"/>
+
+</vector>

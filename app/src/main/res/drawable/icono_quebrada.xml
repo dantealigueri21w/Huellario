@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_quebrada", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M18,100 Q26,60 50,58 Q60,40 76,54 Q98,50 102,100 Z" android:fillColor="#1F3B32" android:fillAlpha="0.85"/>
+    <group android:pivotX="60" android:pivotY="78" android:rotation="-40"><path android:pathData="M60,46 a6,16 0 1,0 0.1,0 Z" android:fillColor="#8B5FA3"/></group>
+    <group android:pivotX="60" android:pivotY="78" android:rotation="-20"><path android:pathData="M60,46 a6,16 0 1,0 0.1,0 Z" android:fillColor="#8B5FA3"/></group>
+    <group android:pivotX="60" android:pivotY="78" android:rotation="0"><path android:pathData="M60,46 a6,16 0 1,0 0.1,0 Z" android:fillColor="#8B5FA3"/></group>
+    <group android:pivotX="60" android:pivotY="78" android:rotation="20"><path android:pathData="M60,46 a6,16 0 1,0 0.1,0 Z" android:fillColor="#8B5FA3"/></group>
+    <group android:pivotX="60" android:pivotY="78" android:rotation="40"><path android:pathData="M60,46 a6,16 0 1,0 0.1,0 Z" android:fillColor="#8B5FA3"/></group>
+    <path android:pathData="M60,71 a7,7 0 1,0 0.1,0 Z" android:fillColor="#E8935C"/>
+
+</vector>

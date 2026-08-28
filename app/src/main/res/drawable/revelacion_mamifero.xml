@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "revelacion_mamifero", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:pathData="M104,150 a60,8 0 1,0 0.1,0 Z" android:fillColor="#1F3B32" android:fillAlpha="0.2"/>
+    <path android:pathData="M40,120 Q40,84 84,80 L140,80 Q168,80 168,104 Q168,122 148,124 L60,124 Q40,124 40,120 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="104" android:startY="80" android:endX="104" android:endY="124">
+                <item android:offset="0" android:color="#A9795A"/><item android:offset="1" android:color="#453729"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M140,80 Q160,64 176,78 Q182,90 168,96 Z" android:fillColor="#453729"/>
+    <path android:pathData="M150,66 L158,80 L166,68 Z" android:fillColor="#453729"/>
+    <path android:pathData="M60,124 L60,148 M84,124 L84,148 M124,124 L124,148 M148,124 L148,148" android:strokeColor="#453729" android:strokeWidth="7" android:strokeLineCap="round"/>
+
+</vector>

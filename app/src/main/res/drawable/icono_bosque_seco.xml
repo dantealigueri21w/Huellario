@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_bosque_seco", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M60,100 L60,80 L44,68 M60,80 L76,66 M60,90 L48,78 M60,90 L74,80" android:strokeColor="#453729" android:strokeWidth="4" android:strokeLineCap="round"/>
+    <path android:pathData="M20,106 L40,102 L34,110 M70,108 L90,104 L100,110" android:strokeColor="#6B5842" android:strokeWidth="1.5" android:fillAlpha="0.5"/>
+
+</vector>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_paramo_alto", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M30,100 C28,78 34,58 24,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.70"/>
+    <path android:pathData="M38,100 C36,78 42,58 44,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.73"/>
+    <path android:pathData="M46,100 C44,78 50,58 40,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.76"/>
+    <path android:pathData="M54,100 C52,78 58,58 60,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.79"/>
+    <path android:pathData="M62,100 C60,78 66,58 56,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.82"/>
+    <path android:pathData="M70,100 C68,78 74,58 76,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.85"/>
+    <path android:pathData="M78,100 C76,78 82,58 72,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.88"/>
+    <path android:pathData="M86,100 C84,78 90,58 92,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.91"/>
+    <path android:pathData="M94,100 C92,78 98,58 88,34" android:strokeColor="#E8935C" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillAlpha="0.94"/>
+    <path android:pathData="M16,96 a44,10 0 1,0 88,0 a44,10 0 1,0 -88,0" android:fillColor="#F2F7F0" android:fillAlpha="0.5"/>
+
+</vector>

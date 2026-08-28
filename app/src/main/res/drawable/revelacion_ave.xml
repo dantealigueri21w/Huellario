@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "revelacion_ave", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path android:pathData="M100,150 a52,10 0 1,0 0.1,0 Z" android:fillColor="#1F3B32" android:fillAlpha="0.18"/>
+    <path android:pathData="M50,140 C40,110 60,72 100,66 C124,62 150,72 158,96 C162,108 154,116 142,112 C146,124 138,134 122,132 C118,146 96,150 78,142 C64,150 50,150 50,140 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="80" android:centerY="90" android:gradientRadius="120">
+                <item android:offset="0" android:color="#8BAF9C"/><item android:offset="1" android:color="#2D5F4C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M96,80 C118,74 138,84 140,104 C122,102 106,96 96,80 Z" android:fillColor="#1F3B32" android:fillAlpha="0.35"/>
+    <path android:pathData="M156,96 L172,92 L156,104 Z" android:fillColor="#E8935C"/>
+    <path android:pathData="M132,86 a4,4 0 1,0 0.1,0 Z" android:fillColor="#1F3B32"/>
+
+</vector>

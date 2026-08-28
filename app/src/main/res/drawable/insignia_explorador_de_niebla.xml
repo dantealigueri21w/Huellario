@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "insignia_explorador_de_niebla", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path android:pathData="M120,8 A112,112 0 1 1 119.9,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="120" android:startY="8" android:endX="120" android:endY="232">
+                <item android:offset="0" android:color="#EDA97A"/>
+                <item android:offset="0.45" android:color="#E8935C"/>
+                <item android:offset="1" android:color="#B06635"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M120,24 A96,96 0 1 1 119.9,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="91" android:centerY="92" android:gradientRadius="200">
+                <item android:offset="0" android:color="#FFFFFF"/>
+                <item android:offset="0.55" android:color="#F2F7F0"/>
+                <item android:offset="1" android:color="#C7D6CC"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M120,24 A96,96 0 1 1 119.9,24 Z" android:strokeColor="#2D5F4C" android:strokeWidth="2" android:fillAlpha="0.45"/>
+    <path android:pathData="M110,130 a46,20 0 1,0 0.1,0 Z" android:fillColor="#F2F7F0" android:fillAlpha="0.55"/>
+    <path android:pathData="M130,112 a38,16 0 1,0 0.1,0 Z" android:fillColor="#F2F7F0" android:fillAlpha="0.45"/>
+    <path android:pathData="M100,150 a34,14 0 1,0 0.1,0 Z" android:fillColor="#F2F7F0" android:fillAlpha="0.5"/>
+    <path android:pathData="M120,158 C116,120 118,90 128,64" android:strokeColor="#2D5F4C" android:strokeWidth="4" android:strokeLineCap="round"/>
+    <path android:pathData="M120.0,150.0 Q126.5,142.0 123.1,132.3 Q116.6,140.3 120.0,150.0 Z" android:fillColor="#2D5F4C"/>
+    <path android:pathData="M118.8,137.0 Q127.2,131.8 126.8,122.0 Q118.4,127.1 118.8,137.0 Z" android:fillColor="#2D5F4C"/>
+    <path android:pathData="M117.6,124.0 Q126.8,122.0 129.1,112.9 Q119.9,114.8 117.6,124.0 Z" android:fillColor="#2D5F4C"/>
+    <path android:pathData="M116.4,111.0 Q125.3,112.2 129.9,104.4 Q120.9,103.2 116.4,111.0 Z" android:fillColor="#2D5F4C"/>
+    <path android:pathData="M115.2,98.0 Q122.8,102.0 129.1,96.1 Q121.4,92.1 115.2,98.0 Z" android:fillColor="#2D5F4C"/>
+    <path android:pathData="M114.0,85.0 Q119.5,91.1 126.8,87.3 Q121.3,81.2 114.0,85.0 Z" android:fillColor="#2D5F4C"/>
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_humedal", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M26,106 a34,6 0 1,0 68,0 a34,6 0 1,0 -68,0" android:fillColor="#2D5F4C" android:fillAlpha="0.20"/>
+    <path android:pathData="M40,100 C38,76 42,50 40,28" android:strokeColor="#2D5F4C" android:strokeWidth="5" android:strokeLineCap="round"/>
+    <path android:pathData="M50,100 C48,76 52,50 50,34" android:strokeColor="#2D5F4C" android:strokeWidth="5" android:strokeLineCap="round"/>
+    <path android:pathData="M60,100 C58,76 62,50 60,28" android:strokeColor="#2D5F4C" android:strokeWidth="5" android:strokeLineCap="round"/>
+    <path android:pathData="M70,100 C68,76 72,50 70,34" android:strokeColor="#2D5F4C" android:strokeWidth="5" android:strokeLineCap="round"/>
+    <path android:pathData="M80,100 C78,76 82,50 80,28" android:strokeColor="#2D5F4C" android:strokeWidth="5" android:strokeLineCap="round"/>
+
+</vector>

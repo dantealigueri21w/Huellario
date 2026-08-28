@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_costa_rocosa", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M22,100 Q30,66 54,70 Q66,50 84,64 Q100,58 98,84 Q104,100 90,100 Z" android:fillColor="#1F3B32"/>
+    <path android:pathData="M18,90 Q34,78 50,90 T82,90 T110,88" android:strokeColor="#F2F7F0" android:strokeWidth="5" android:strokeLineCap="round" android:fillAlpha="0.85"/>
+
+</vector>

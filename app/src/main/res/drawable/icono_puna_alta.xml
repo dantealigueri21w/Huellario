@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generado por documentos-fuente/_scripts-generadores/gen_huellario_vector.py
+     "icono_puna_alta", desde una fuente unica. No editar a mano: editar el script y regenerar.
+     La sombra se aplica desde Compose (Modifier.shadow), VectorDrawable no tiene filtros. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:pathData="M20,100 L38,58 L60,72 L82,44 L104,100 Z" android:fillColor="#8B5FA3" android:fillAlpha="0.85"/>
+    <path android:pathData="M82,44 L92,58 L72,58 Z" android:fillColor="#F2F7F0"/>
+    <path android:pathData="M52,80 L62,92 M76,68 L84,80" android:strokeColor="#1F3B32" android:strokeWidth="2" android:fillAlpha="0.35"/>
+
+</vector>
